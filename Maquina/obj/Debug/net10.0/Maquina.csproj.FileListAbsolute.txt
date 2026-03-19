@@ -1,0 +1,14 @@
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\bin\Debug\net10.0\Maquina.exe
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\bin\Debug\net10.0\Maquina.deps.json
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\bin\Debug\net10.0\Maquina.runtimeconfig.json
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\bin\Debug\net10.0\Maquina.dll
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\bin\Debug\net10.0\Maquina.pdb
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.AssemblyInfoInputs.cache
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.AssemblyInfo.cs
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.csproj.CoreCompileInputs.cache
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.dll
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\refint\Maquina.dll
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.pdb
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\Maquina.genruntimeconfig.cache
+C:\Users\ferna\Videos\Patrones\COMPOSITE\Maquina\obj\Debug\net10.0\ref\Maquina.dll
